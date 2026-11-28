@@ -111,6 +111,10 @@ No code required. Promotion ends Dec 6.
 
   > ~~$169~~ $89 lifetime (47% off) or ~~$59~~ $39 first year (34% off), no code needed, ends Dec 15
 
+- <picture><img src="https://www.google.com/s2/favicons?domain=vibeisland.app&sz=64" width="16" height="16" alt=""></picture> [Vibe Island](https://vibeisland.app/) - Mac notch panel for Claude Code, Codex, Cursor and 27 more coding agents: approve, answer, or jump to the exact terminal tab.
+
+  > ~~$19.99~~ $11.99 license (40% off), no code needed, ends Dec 1
+
 - <picture><img src="https://www.google.com/s2/favicons?domain=opencomputer.dev&sz=64" width="16" height="16" alt=""></picture> [OpenComputer](https://opencomputer.dev/blog/black-friday-2026/) - Open-source cloud coding agent that takes tasks in Slack, runs Claude Code or Codex on a cloud machine, and opens pull requests.
 
   > ~~$20~~ $10 a month Pro with 4,000 work minutes, or ~~$200~~ $100 Max with 50,000, new plans, no code needed, ends Nov 30
@@ -251,6 +255,10 @@ No code required. Promotion ends Dec 6.
 
   > ~~$49~~ $34.30 Pro license, code `BLACKFRIDAY`, ends Dec 6
 
+- <picture><img src="https://www.google.com/s2/favicons?domain=apxy.dev&sz=64" width="16" height="16" alt=""></picture> [APXY](https://apxy.dev/?utm_source=github&utm_medium=bf_list&utm_campaign=bfcm2026) - Local HTTP/HTTPS debugging proxy with a CLI and MCP server so coding agents can check the real requests their code sends. macOS and Linux.
+
+  > ~~$99~~ $69.30 Pro license, one-time for 3 devices, code `APXY2026`
+
 ### Testing and Security
 
 - <picture><img src="https://www.google.com/s2/favicons?domain=vibeappscanner.com&sz=64" width="16" height="16" alt=""></picture> [Vibe App Scanner](https://vibeappscanner.com/black-friday) - Security scanner for live apps and source code.
@@ -264,6 +272,10 @@ No code required. Promotion ends Dec 6.
 - <picture><img src="https://www.google.com/s2/favicons?domain=devicemcp.ai&sz=64" width="16" height="16" alt=""></picture> [Device MCP](https://devicemcp.ai/) - MCP server that lets AI agents tap, type, and test on real iPhones and iPads.
 
   > ~~$69~~ From $34.50, early bird, or 30% off with code `BF2026`
+
+- <picture><img src="https://www.google.com/s2/favicons?domain=shipbastion.com&sz=64" width="16" height="16" alt=""></picture> [VibeShield Pro](https://shipbastion.com/) - Pre-launch web security scanner for Cursor, Lovable, Bolt, v0, Next.js, and Supabase apps (52 client JS secret patterns, read-only PostgREST RLS & public bucket checks, 10 Observatory security headers, and exposed `.env`/`.git`/`.map` detection).
+
+  > ~~$9~~ $2 one-time lifetime (78% off), or ~~$29~~ $5 3-in-1 Developer Suite (83% off), no code needed, ends Dec 2
 
 ## Ship
 
@@ -285,6 +297,10 @@ No code required. Promotion ends Dec 6.
 
   > First-year sale on selected domain extensions, ends Dec 4
 
+- <picture><img src="https://www.google.com/s2/favicons?domain=staxa.dev&sz=64" width="16" height="16" alt=""></picture> [Staxa](https://staxa.dev/#pricing) - Hosting for SaaS with an isolated app, database, subdomain and SSL for each customer, from a dashboard or one API call.
+
+  > 50% off the first 3 months of Starter ($49 → $24.50/mo) or Growth ($199 → $99.50/mo), code `STAXABF50`, monthly billing, new subscriptions, first 100 customers, ends Nov 30
+
 ### Analytics and App Stores
 
 - <picture><img src="https://www.google.com/s2/favicons?domain=pirsch.io&sz=64" width="16" height="16" alt=""></picture> [Pirsch](https://pirsch.io/pricing) - Privacy-friendly web analytics.
@@ -294,6 +310,10 @@ No code required. Promotion ends Dec 6.
 - <picture><img src="https://www.google.com/s2/favicons?domain=pulsetic.com&sz=64" width="16" height="16" alt=""></picture> [Pulsetic](https://pulsetic.com/black-friday/) - Uptime monitoring and status pages.
 
   > 35% off the first payment on any paid plan, code `BLACKFRIDAY35`, ends Dec 3
+
+- <picture><img src="https://www.google.com/s2/favicons?domain=www.12hpy.com&sz=64" width="16" height="16" alt=""></picture> [12happy](https://www.12hpy.com/deals/black-friday?utm_source=hehachris&utm_medium=deal-list&utm_campaign=black-friday-2026) - Uptime monitoring and status pages.
+
+  > 3 months of Pro free, code `BLACKFRIDAY`, no card, first 100 accounts, ends Dec 1
 
 - <picture><img src="https://www.google.com/s2/favicons?domain=tryastro.app&sz=64" width="16" height="16" alt=""></picture> [Astro](https://tryastro.app/) - App Store keyword tracking for Apple developers.
 
